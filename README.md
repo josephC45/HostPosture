@@ -11,3 +11,8 @@ A modular PowerShell script module for collecting structured Windows host postur
 - **`Get-HostNetworkPosture`**: Correlates network adapters, IPv4 addresses/prefixes, default gateways, DNS servers, and network profile categories by `InterfaceIndex`.
 - **`Get-HostProcessPosture`**: Queries `Win32_Process` once and indexes `ProcessId` and `ParentProcessId` to map parent names and direct child processes (`ChildCount`, `ChildPids`, `ChildNames`).
 - **`Get-HostPosture`**: Combines all collectors into a single timestamped snapshot object with optional filter switches and an `Errors` list.
+
+## Import
+After cloning the repository, import the module from its `.psm1` file:
+```powershell
+Import-Module ./path/to/YourModule.psm1
