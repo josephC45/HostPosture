@@ -1,5 +1,5 @@
 # HostPosture
-A modular PowerShell script module for collecting structured Windows host posture data in lab and authorized assessment environments.
+PowerShell module for collecting structured Windows host posture data in lab and authorized assessment environments.
 
 ## Overview
 `HostPosture` separates data collection into focused functions that return consistent `[PSCustomObject]` records, coordinated by `Get-HostPosture`. Each collector is isolated so an error in one check records a message in `Errors` rather than aborting the entire snapshot.
